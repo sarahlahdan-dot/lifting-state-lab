@@ -1,21 +1,18 @@
 import "./counter.css";
 
-
-function CounterControls({count,handleDecrease,handleIncrease}) {
-    
+function CounterControls({count,increase,decrease}) {
   return (
     <div className="counter-controls">
       <button
         className="btn secondary"
-        onClick={handleDecrease}
-        
+        onClick={decrease}
       >
-        −
+        -
       </button>
 
       <button
         className="btn primary"
-        onClick={handleIncrease}
+        onClick={increase}
       >
         +
       </button>
